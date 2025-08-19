@@ -1,0 +1,2 @@
+# skripdik-web
+web
